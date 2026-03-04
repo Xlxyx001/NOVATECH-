@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTech - Accueil</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Fichier CSS personnalisé -->
+  <link rel="stylesheet" href="style.css">
+
+  
+  
+</head>
+
+<body>
+
+  <!--  NAVBAR  -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand  fw-bold" href="index.html">NovaTech</a>
+
+      <!-- Bouton hamburger mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Liens de navigation -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="apropos.html">À propos</a>
+          </li>
+          <li class="nav-item">
+            <a class=" btn btn-primary text-white ms-2 px-3" href="">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--  HEADER SECTION  -->
+  <header class="bg-light text-center py-5 mt-5">
+    <div class="container">
+      <h1 class="display-4">Bienvenue chez NovaTech</h1>
+      <p class="lead">Nous développons des solutions digitales modernes et performantes.</p>
+      <a href="services.html" class="btn btn-primary btn-lg me-2">Nos Services</a>
+      <a  class="btn btn-outline-dark btn-lg">Nous contacter</a>
+    </div>
+  </header>
+
+  <!--  SECTION SERVICES  -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center text-dark">Nos Services</h2>
+
+      <div class="row g-4">
+
+        <!-- Carte 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/sit wb.png" class="card-img-top" alt="Développement de site web">
+            <div class="card-body text-center">
+              <h5 class="card-title">Développement Web</h5>
+              <p class="card-text">Création de sites web modernes et responsives.</p>
+              <a href="services.html" class="btn btn-primary">Découvrir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/app dev.png" class="card-img-top" alt="Développement application mobile">
+            <div class="card-body text-center">
+              <h5 class="card-title">Applications Mobiles</h5>
+              <p class="card-text">Applications Android et iOS performantes.</p>
+              <a href="services.html" class="btn btn-primary">Découvrir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="IMG/lMJ5j.jpg" class="card-img-top" alt="Cybersécurité et protection des données">
+            <div class="card-body text-center">
+              <h5 class="card-title">Cybersécurité</h5>
+              <p class="card-text">Protection et sécurisation de vos données.</p>
+              <a href="services.html" class="btn btn-primary">Découvrir</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION A PROPOS -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Image -->
+        <div class="col-md-4">
+          <img src="IMG/NOVA.png" class="img-fluid rounded" alt="Équipe NovaTech">
+        </div>
+
+        <!-- Texte -->
+        <div class="col-md-8">
+          <h2>Qui sommes-nous ?</h2>
+          <p>
+            NovaTech est une entreprise spécialisée dans les solutions digitales innovantes.
+            Notre mission est d’accompagner les entreprises dans leur transformation numérique.
+          </p>
+          <span class="badge bg-primary">Innovation</span>
+          <span class="badge bg-secondary">Performance</span>
+          <br><br>
+          <a href="apropos.html" class="btn btn-dark">En savoir plus</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION CONTACT  -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contactez-nous</h2>
+
+      <form>
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="prenom" class="form-label">Prénom</label>
+            <input type="text" class="form-control" id="prenom">
+          </div>
+
+          <div class="col-md-6">
+            <label for="nom" class="form-label">Nom</label>
+            <input type="text" class="form-control" id="nom">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email">
+        </div>
+
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!--  FOOTER  -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+
+        <!-- Colonne 1 -->
+        <div class="col-md-4">
+          <h5>NovaTech</h5>
+          <p>Entreprise spécialisée dans le développement digital et la cybersécurité.</p>
+        </div>
+
+        <!-- Colonne 2 -->
+        <div class="col-md-4">
+          <h5>Navigation</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white">Accueil</a></li>
+            <li><a href="services.html" class="text-white">Services</a></li>
+            <li><a href="contact.html" class="text-white">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 -->
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <p>Email : novatech@gmail.com</p>
+          <p>Téléphone : +225 05 66 55 15 12</p>
+        </div>
+
+      </div>
+
+      <hr>
+      <p class="text-center mb-0">&copy; 2026 NovaTech - Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+body{
+background-image: url(IMG/Thought\ —\ Why\ Is\ Computer\ Science\ a\ Good\ Topic\ to\ Study_.jpeg);
+}
+
+/* Police globale */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Effet hover sur les cards */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+/* Padding pour éviter que la navbar fixe cache le contenu */
+body {
+  padding-top: 70px;
+}
+
+h1.display-4{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+h2{
+  color: black;
+  font-weight: bold;
+
+}
+label.form-label{
+   color: black;
+  font-weight: lighter;
+
+}
+p1{
+  color: white;
+  font-weight: bolder;
+}
+p2{
+  color:white;
+  font-weight: bolder;
+}
+h5{
+  color: white;
+  font-weight: bolder;
+}
+h1.loyal{
+  text-align: center;
+  color:white ;
+  margin-bottom: 2rem;
+  font-weight: bolder;
+}
